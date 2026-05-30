@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Speed Controller",
+  "version": "1.0",
+  "description": "Control video playback speed with S, D, and R keys, featuring a draggable indicator.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

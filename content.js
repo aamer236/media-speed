@@ -13,14 +13,14 @@
   // Style the badge (High-tech, clean look)
   Object.assign(badge.style, {
     position: 'fixed',
-    top: '20px',
-    right: '20px',
+    top: '50%',
+    left: '10px',
     zIndex: '999999',
-    padding: '8px 12px',
+    padding: '4px 8px',
     backgroundColor: 'rgba(28, 28, 30, 0.85)',
     color: '#00ff66',
     fontFamily: 'monospace',
-    fontSize: '14px',
+    fontSize: '11px',
     fontWeight: 'bold',
     borderRadius: '6px',
     border: '1px solid #333',
